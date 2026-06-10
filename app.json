@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "todo-mobile",
-    "slug": "todo-mobile",
+    "slug": "grand",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/logo.png",
@@ -13,7 +13,7 @@
         "foregroundImage": "./assets/images/logo.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.siva_krishna_2206.todomobile"
+      "package": "com.siva_krishna_2206.grand"
     },
     "plugins": [
       "expo-router",
@@ -34,7 +34,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "2ce5b95b-7880-4f9d-b7e0-c98caf070d8c"
+        "projectId": "3e72c916-bf3d-492c-af90-d52a4aa75bcb"
       }
     },
     "owner": "siva_krishna_2206"
