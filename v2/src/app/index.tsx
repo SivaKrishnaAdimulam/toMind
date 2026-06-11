@@ -15,6 +15,7 @@ const formatDate = () => {
 };
 
 const PRIORITY_EMOJI = { high: '🔴', medium: '🟠', low: '🟢' };
+const PRIORITY_ORDER = { high: 0, medium: 1, low: 2 };
 
 export default function App() {
   const [fontsLoaded] = useFonts({
@@ -66,11 +67,16 @@ export default function App() {
     return <View style={styles.loadingContainer}><Text>Loading...</Text></View>;
   }
 
-  const filtered = todos.filter(t => {
-    if (filter === 'Active') return !t.completed;
-    if (filter === 'Done')   return t.completed;
-    return true;
-  });
+  const filtered = todos
+    .filter(t => {
+      if (filter === 'Active') return !t.completed;
+      if (filter === 'Done')   return t.completed;
+      return true;
+    })
+    .sort((a: any, b: any) =>
+      PRIORITY_ORDER[a.priority as keyof typeof PRIORITY_ORDER] -
+      PRIORITY_ORDER[b.priority as keyof typeof PRIORITY_ORDER]
+    );
 
   const doneCount = todos.filter(t => t.completed).length;
   const activeCount = todos.filter(t => !t.completed).length;
