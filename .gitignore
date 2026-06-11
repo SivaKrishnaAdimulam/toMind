@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+.expo/
+
+# Android build output
+v1/android/
+v2/android/
+
+# Misc
+*.log
+.DS_Store
